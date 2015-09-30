@@ -8,7 +8,6 @@
 * :hand: Build project: works on simple cases (no dependencies between IntelliJ modules, etc.)
 * :hand: Run/Debug configuration: work, you can run a toplevel function, you can set breakpoints and watch variables
 * :hand: Go to declaration: works partially 
-  - opens the correct file, but doesn't highlight the correct declaration
   - does not work for multiple implementations (e.g. classes satisfying an interface)
 * :hand: Code completion: mostly done (1)
 * :x: Structure window: should work but there seems to be a bug
