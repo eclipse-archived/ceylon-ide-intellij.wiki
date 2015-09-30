@@ -17,7 +17,7 @@
 * :x: Index of declarations for fast navigation
 * :hand: Go to class/symbol (needs index)
 * :x: Mixed Java/Ceylon projects
-* :hand: Quick fixes
+* :hand: Quick fixes (WIP)
 * :x: Refactorings
 * Many other things that I missed :)
 
