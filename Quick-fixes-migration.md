@@ -2,7 +2,9 @@ This lists the quick fixes migrated from Eclipse to ceylon-ide-common, with a sn
 
 ## 100: Function or value does not exist
 ```
-hello = "world";
+void a() {
+    hello = "world";
+}
 ```
 
 ## 102: Type declaration does not exist
@@ -26,7 +28,9 @@ class AA() satisfies A {}
 ## 350: TODO (ambiguous names)
 
 ## 310: alias of abstract class must be annotated abstract
+```
 class AA() => A();
+```
 
 ## 400/402: imported xyz is not shared / xyz is not visible
 ```
