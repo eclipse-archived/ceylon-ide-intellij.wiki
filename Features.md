@@ -10,14 +10,14 @@
 * :hand: Go to declaration: works partially 
   - opens the correct file, but doesn't highlight the correct declaration
   - does not work for multiple implementations (e.g. classes satisfying an interface)
-* :hand: Code completion: started, but very alpha (1)
+* :hand: Code completion: mostly done (1)
 * :x: Structure window: should work but there seems to be a bug
 * :+1: Code formatting/indentation: mostly works (does not use ceylon.formatter)
 * :hand: Live templates + postfix completion: POC for one of each
 * :x: Index of declarations for fast navigation
-* :x: Go to class/symbol (needs index)
+* :hand: Go to class/symbol (needs index)
 * :x: Mixed Java/Ceylon projects
-* :x: Quick fixes
+* :hand: Quick fixes
 * :x: Refactorings
 * Many other things that I missed :)
 
