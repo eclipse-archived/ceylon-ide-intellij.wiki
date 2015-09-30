@@ -10,7 +10,7 @@
 * :hand: Go to declaration: works partially 
   - does not work for multiple implementations (e.g. classes satisfying an interface)
 * :hand: Code completion: mostly done (1)
-* :x: Structure window: should work but there seems to be a bug
+* :+1: Works (except for syntax highlighting)
 * :+1: Code formatting/indentation: mostly works (does not use ceylon.formatter)
 * :hand: Live templates + postfix completion: POC for one of each
 * :x: Index of declarations for fast navigation
