@@ -3,19 +3,69 @@ This lists the quick fixes migrated from Eclipse to ceylon-ide-common, with a sn
 ## 100: Function or value does not exist
 ```
 void a() {
+    print(hello);
+}
+```
+Available fixes:
+ * create local value 'hello'
+ * create toplevel value 'hello'
+ * create toplevel value 'hello' in a new source file
+ * create local object 'hello'
+ * create toplevel object 'hello'
+ * create toplevel object 'hello' in a new source file
+
+```
+void a() {
     hello = "world";
 }
 ```
+Available fixes:
+ * declare local value 'hello'
+ * create local value 'hello'
+ * create toplevel value 'hello'
+ * create toplevel value 'hello' in a new source file
+
+## 101: no matching parameter for named argument foo declared by bar
+```
+print { msg = "hello"; };
+```
+Available fixes:
+ * add parameter 'foo' to 'bar'
 
 ## 102: Type declaration does not exist
 ```
 SerializationContext foo;
 ```
-enums:
+Available fixes:
+ * Add import of class ... in package ...
+ * Change reference to Deserialization in package ...
+
 ```
 class A() of B | c { }
 interface D of E | f { }
 ```
+Available fixes on `B`:
+ * Create enumerated class B
+ * Change reference to A/D
+Available fixes on `c`:
+ * Create enumerated object c
+ * Add parameter C to A
+ * Create local/toplevel value/object c / in a new source file
+Available fixes on `E`:
+ * Create enumerated interface c
+ * Change reference to A/D
+Available fixes on `f`:
+ * Create enumerated object f
+ * Add parameter f to D
+ * Create local/toplevel value/object f / in a new source file
+
+```
+Abc("");
+```
+Available fixes:
+ * Create local class 'Abc'
+ * Create toplevel class 'Abc' / in a new source file
+ * Change reference to ...
 
 ## 300: Formal member a of A not implemented in class hierarchy
 ```
