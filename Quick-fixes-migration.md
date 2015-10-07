@@ -94,13 +94,19 @@ interface A {
 }
 class AA() satisfies A {}    
 ```
+Available fixes:
+ * refine inherited formal members of AA *(IJ :white_check_mark: / EC :x:)*
+ * make AA abstract *(IJ :white_check_mark: / EC :x:)*
 
 ## 350: TODO (ambiguous names)
 
 ## 310: alias of abstract class must be annotated abstract
 ```
-class AA() => A();
+abstract class A() {}
+class AA() => A(); 
 ```
+Available fixes:
+ * make AA abstract *(IJ :white_check_mark: / EC :x:)*
 
 ## 400/402: imported xyz is not shared / xyz is not visible
 ```
@@ -112,6 +118,8 @@ class AA() extends A() {
     super.a();
 }
 ```
+Available fixes:
+ * make a shared in A *(IJ :white_check_mark: / EC :x:)*
 
 ## 705: default constructor must be annotated shared
 ```
@@ -119,6 +127,8 @@ class A {
     new() {}
 }
 ```
+Available fixes:
+ * make default constructor shared in A *(IJ :white_check_mark: / EC :x:)*
 
 ## 500/510: member refines a non-default, non-formal member / inherited attribute may not be assigned in initializer and is neither formal nor default so may not be refined
 ```
