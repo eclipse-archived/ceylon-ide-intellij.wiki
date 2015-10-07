@@ -26,9 +26,9 @@ void a() {
 ```
 Available fixes:
  * declare local value 'hello' *(IJ :white_check_mark: / EC :x:)*
- * create local value 'hello'
- * create toplevel value 'hello'
- * create toplevel value 'hello' in a new source file
+ * create local value 'hello' *(see above)*
+ * create toplevel value 'hello' *(see above)*
+ * create toplevel value 'hello' in a new source file *(see above)*
 
 ## 101: no matching parameter for named argument foo declared by bar
 ```
@@ -58,13 +58,16 @@ interface D of E | f { }
 Available fixes on `B`:
  * Create enumerated class B  *(IJ :white_check_mark: / EC :x:)*
  * Change reference to A/D *not presente in IJ ?!*
+
 Available fixes on `c`:
  * Create enumerated object c  *(IJ :white_check_mark: / EC :x:)*
  * Add parameter c to A *(IJ :x: linked mode / EC :x:)*
  * Create local/toplevel value/object c / in a new source file *(IJ :x: / EC :x:)*
+
 Available fixes on `E`:
  * Create enumerated interface c *(IJ :white_check_mark: / EC :x:)*
  * Change reference to A/D
+
 Available fixes on `f`:
  * Create enumerated object f *(IJ :white_check_mark: / EC :x:)*
  * Create local/toplevel value/object f / in a new source file
