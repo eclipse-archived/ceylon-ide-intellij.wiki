@@ -7,12 +7,12 @@ void a() {
 }
 ```
 Available fixes:
- * create local value 'hello'
- * create toplevel value 'hello'
- * create toplevel value 'hello' in a new source file
- * create local object 'hello'
- * create toplevel object 'hello'
- * create toplevel object 'hello' in a new source file
+ * create local value 'hello' *(IJ :x: linked mode / EC :x:)*
+ * create toplevel value 'hello' *(IJ :x: linked mode / EC :x:)*
+ * create toplevel value 'hello' in a new source file *(IJ :x: / EC :x:)*
+ * create local object 'hello' *(IJ :white_check_mark: / EC :x:)*
+ * create toplevel object 'hello' *(IJ :white_check_mark: / EC :x:)*
+ * create toplevel object 'hello' in a new source file *(IJ :x: / EC :x:)*
 
 ```
 void a() {
@@ -20,52 +20,57 @@ void a() {
 }
 ```
 Available fixes:
- * declare local value 'hello'
+ * declare local value 'hello' *(IJ :white_check_mark: / EC :x:)*
  * create local value 'hello'
  * create toplevel value 'hello'
  * create toplevel value 'hello' in a new source file
 
 ## 101: no matching parameter for named argument foo declared by bar
 ```
-print { msg = "hello"; };
+void aa(Integer b) {
+}
+
+void run() {
+    aa { a = 2; };
+}
 ```
 Available fixes:
- * add parameter 'foo' to 'bar'
+ * add parameter 'a' to 'aa' *(IJ :x: linked mode / EC :x:)*
+ * change reference to 'b'  *(IJ :white_check_mark: / EC :x:)*
 
 ## 102: Type declaration does not exist
 ```
 SerializationContext foo;
 ```
 Available fixes:
- * Add import of class ... in package ...
- * Change reference to Deserialization in package ...
+ * Add import of class ... in package ... *(IJ :white_check_mark: / EC :x:)*
+ * Change reference to Deserialization in package ... *(IJ :white_check_mark: / EC :x:)*
 
 ```
 class A() of B | c { }
 interface D of E | f { }
 ```
 Available fixes on `B`:
- * Create enumerated class B
- * Change reference to A/D
+ * Create enumerated class B  *(IJ :white_check_mark: / EC :x:)*
+ * Change reference to A/D *not presente in IJ ?!*
 Available fixes on `c`:
- * Create enumerated object c
- * Add parameter C to A
- * Create local/toplevel value/object c / in a new source file
+ * Create enumerated object c  *(IJ :white_check_mark: / EC :x:)*
+ * Add parameter c to A *(IJ :x: linked mode / EC :x:)*
+ * Create local/toplevel value/object c / in a new source file *(IJ :x: / EC :x:)*
 Available fixes on `E`:
- * Create enumerated interface c
+ * Create enumerated interface c *(IJ :white_check_mark: / EC :x:)*
  * Change reference to A/D
 Available fixes on `f`:
- * Create enumerated object f
- * Add parameter f to D
+ * Create enumerated object f *(IJ :white_check_mark: / EC :x:)*
  * Create local/toplevel value/object f / in a new source file
 
 ```
 Abc("");
 ```
 Available fixes:
- * Create local class 'Abc'
- * Create toplevel class 'Abc' / in a new source file
- * Change reference to ...
+ * Create local class 'Abc' *(IJ :white_check_mark: / EC :x:)*
+ * Create toplevel class 'Abc' / in a new source file  *(IJ :white_check_mark: / EC :x:)* /  *(IJ :x: / EC :x:)*
+ * Change reference to ...  *(IJ :white_check_mark: / EC :x:)*
 
 ## 300: Formal member a of A not implemented in class hierarchy
 ```
