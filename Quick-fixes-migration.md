@@ -12,11 +12,11 @@ void a() {
 }
 ```
 Available fixes:
- * create local value 'hello' *(IJ :x: linked mode / EC :x:)*
- * create toplevel value 'hello' *(IJ :x: linked mode / EC :x:)*
+ * create local value 'hello' *(IJ :x: linked mode / EC :white_check_mark:)*
+ * create toplevel value 'hello' *(IJ :x: linked mode / EC :white_check_mark:)*
  * create toplevel value 'hello' in a new source file *(IJ :x: / EC :x:)*
- * create local object 'hello' *(IJ :white_check_mark: / EC :x:)*
- * create toplevel object 'hello' *(IJ :white_check_mark: / EC :x:)*
+ * create local object 'hello' *(IJ :white_check_mark: / EC :white_check_mark:)*
+ * create toplevel object 'hello' *(IJ :white_check_mark: / EC :white_check_mark:)*
  * create toplevel object 'hello' in a new source file *(IJ :x: / EC :x:)*
 
 ```
@@ -25,7 +25,7 @@ void a() {
 }
 ```
 Available fixes:
- * declare local value 'hello' *(IJ :white_check_mark: / EC :x:)*
+ * declare local value 'hello' *(IJ :white_check_mark: / EC :white_check_mark:)*
  * create local value 'hello' *(see above)*
  * create toplevel value 'hello' *(see above)*
  * create toplevel value 'hello' in a new source file *(see above)*
@@ -40,45 +40,45 @@ void run() {
 }
 ```
 Available fixes:
- * add parameter 'a' to 'aa' *(IJ :x: linked mode / EC :x:)*
- * change reference to 'b'  *(IJ :white_check_mark: / EC :x:)*
+ * add parameter 'a' to 'aa' *(IJ :x: linked mode / EC :white_check_mark:)*
+ * change reference to 'b'  *(IJ :white_check_mark: / EC :white_check_mark:)*
 
 ## 102: Type declaration does not exist
 ```
 SerializationContext foo;
 ```
 Available fixes:
- * Add import of class ... in package ... *(IJ :white_check_mark: / EC :x:)*
- * Change reference to Deserialization in package ... *(IJ :white_check_mark: / EC :x:)*
+ * Add import of class ... in package ... *(IJ :white_check_mark: / EC :white_check_mark:)*
+ * Change reference to Deserialization in package ... *(IJ :white_check_mark: / EC :white_check_mark:)*
 
 ```
 class A() of B | c { }
 interface D of E | f { }
 ```
 Available fixes on `B`:
- * Create enumerated class B  *(IJ :white_check_mark: / EC :x:)*
+ * Create enumerated class B  *(IJ :white_check_mark: / EC :white_check_mark:)*
  * Change reference to A/D *not presente in IJ ?!*
 
 Available fixes on `c`:
- * Create enumerated object c  *(IJ :white_check_mark: / EC :x:)*
- * Add parameter c to A *(IJ :x: linked mode / EC :x:)*
+ * Create enumerated object c  *(IJ :white_check_mark: / EC :white_check_mark:)*
+ * Add parameter c to A *(IJ :x: linked mode / EC :white_check_mark:)*
  * Create local/toplevel value/object c / in a new source file *(IJ :x: / EC :x:)*
 
 Available fixes on `E`:
- * Create enumerated interface c *(IJ :white_check_mark: / EC :x:)*
+ * Create enumerated interface c *(IJ :white_check_mark: / EC :white_check_mark:)*
  * Change reference to A/D
 
 Available fixes on `f`:
- * Create enumerated object f *(IJ :white_check_mark: / EC :x:)*
+ * Create enumerated object f *(IJ :white_check_mark: / EC :white_check_mark:)*
  * Create local/toplevel value/object f / in a new source file
 
 ```
 Abc("");
 ```
 Available fixes:
- * Create local class 'Abc' *(IJ :white_check_mark: / EC :x:)*
- * Create toplevel class 'Abc' / in a new source file  *(IJ :white_check_mark: / EC :x:)* /  *(IJ :x: / EC :x:)*
- * Change reference to ...  *(IJ :white_check_mark: / EC :x:)*
+ * Create local class 'Abc' *(IJ :white_check_mark: / EC :white_check_mark:)*
+ * Create toplevel class 'Abc' / in a new source file  *(IJ :white_check_mark: / EC :white_check_mark:)* /  *(IJ :x: / EC :x:)*
+ * Change reference to ...  *(IJ :white_check_mark: / EC :white_check_mark:)*
 
 ## 200: toplevel/shared value must explicitly specify a type
 ```
@@ -95,8 +95,8 @@ interface A {
 class AA() satisfies A {}    
 ```
 Available fixes:
- * refine inherited formal members of AA *(IJ :white_check_mark: / EC :x:)*
- * make AA abstract *(IJ :white_check_mark: / EC :x:)*
+ * refine inherited formal members of AA *(IJ :white_check_mark: / EC :white_check_mark:)*
+ * make AA abstract *(IJ :white_check_mark: / EC :white_check_mark:)*
 
 ## 350: TODO (ambiguous names)
 
@@ -106,7 +106,7 @@ abstract class A() {}
 class AA() => A(); 
 ```
 Available fixes:
- * make AA abstract *(IJ :white_check_mark: / EC :x:)*
+ * make AA abstract *(IJ :white_check_mark: / EC :white_check_mark:)*
 
 ## 400/402: imported xyz is not shared / xyz is not visible
 ```
@@ -119,7 +119,7 @@ class AA() extends A() {
 }
 ```
 Available fixes:
- * make a shared in A *(IJ :white_check_mark: / EC :x:)*
+ * make a shared in A *(IJ :white_check_mark: / EC :white_check_mark:)*
 
 ## 705: default constructor must be annotated shared
 ```
@@ -128,7 +128,7 @@ class A {
 }
 ```
 Available fixes:
- * make default constructor shared in A *(IJ :white_check_mark: / EC :x:)*
+ * make default constructor shared in A *(IJ :white_check_mark: / EC :white_check_mark:)*
 
 ## 500/510: member refines a non-default, non-formal member / inherited attribute may not be assigned in initializer and is neither formal nor default so may not be refined
 ```
