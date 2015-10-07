@@ -3,6 +3,7 @@ This lists the quick fixes migrated from Eclipse to ceylon-ide-common, with a sn
 *Note on how to read those cryptic emojis:*
  * *(IJ :x: linked mode / EC :x:)* means the IntelliJ version was started but lacks linked mode, and the Eclipse version isn't started
  * *(IJ :x: / EC :x:)* means the quick fix hasn't been ported yet
+ * *(IJ :white_check_mark:)* means the quick fix has been ported with no regression
 
 ## 100: Function or value does not exist
 ```
