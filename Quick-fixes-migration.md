@@ -1,5 +1,9 @@
 This lists the quick fixes migrated from Eclipse to ceylon-ide-common, with a snippet that will trigger the corresponding errors.
 
+*Note on how to read those cryptic emojis:*
+ * *(IJ :x: linked mode / EC :x:)* means the IntelliJ version was started but lacks linked mode, and the Eclipse version isn't started
+ * *(IJ :x: / EC :x:)* means the quick fix hasn't been ported yet
+
 ## 100: Function or value does not exist
 ```
 void a() {
