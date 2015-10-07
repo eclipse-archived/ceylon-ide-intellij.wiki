@@ -80,6 +80,13 @@ Available fixes:
  * Create toplevel class 'Abc' / in a new source file  *(IJ :white_check_mark: / EC :x:)* /  *(IJ :x: / EC :x:)*
  * Change reference to ...  *(IJ :white_check_mark: / EC :x:)*
 
+## 200: toplevel/shared value must explicitly specify a type
+```
+shared value a = 1;
+```
+Available fix:
+ * declare explicit type Integer *(IJ :x: / EC :x:)*
+
 ## 300: Formal member a of A not implemented in class hierarchy
 ```
 interface A {
