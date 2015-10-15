@@ -25,7 +25,8 @@ TODO: NestedCompletionProposal, NestedLiteralCompletionProposal
 TODO: preferences.getBoolean(\iCHAIN_LINKED_MODE_ARGUMENTS)
 
 ## KeywordCompletionProposal
-TODO selection
+:white_check_mark: IJ  
+:white_check_mark: EC
 
 ## MemberNameCompletions
 :white_check_mark: IJ  
@@ -44,7 +45,8 @@ TODO
 :white_check_mark: Common
 
 ## RefinementCompletionProposal
-TODO selection, linked mode
+:white_check_mark: IJ  
+:x: EC
 
 ## TypeArgumentListCompletions
 :white_check_mark: IJ  
