@@ -52,7 +52,7 @@ TODO linked mode (there's also code duplicated from InvocationProposal: nested c
 
 ## RefinementCompletionProposal
 :white_check_mark: IJ  
-:x: EC
+:white_check_mark: EC
 
 ## TypeArgumentListCompletions
 :white_check_mark: IJ  
