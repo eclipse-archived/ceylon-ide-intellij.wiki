@@ -40,7 +40,10 @@ TODO ModuleDescriptorProposal, ModuleProposal, JDKModuleProposal
 TODO QueriedModulePackageProposal, ImportedModulePackageProposal, PackageDescriptorProposal
 
 ## ParametersCompletionProposal
-TODO
+:white_check_mark: IJ  
+:x: EC
+
+TODO linked mode (there's also code duplicated from InvocationProposal: nested classes, linked mode etc)
 
 ## ProposalComparator
 :white_check_mark: Common
