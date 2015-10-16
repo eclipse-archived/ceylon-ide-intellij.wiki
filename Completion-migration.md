@@ -20,8 +20,9 @@ TODO: the selection is duplicated in `ControlStructureCompletionProposal` and `i
 :white_check_mark: EC
 
 ## InvocationCompletionProposal
-TODO: merge all functions named `newXyz` into a single one with the same signature as InvocationCompletionProposal's constructor
-TODO: NestedCompletionProposal, NestedLiteralCompletionProposal
+:white_check_mark: IJ  
+:x: EC
+
 TODO: preferences.getBoolean(\iCHAIN_LINKED_MODE_ARGUMENTS)
 
 ## KeywordCompletionProposal
