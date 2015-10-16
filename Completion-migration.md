@@ -38,7 +38,8 @@ TODO: preferences.getBoolean(\iCHAIN_LINKED_MODE_ARGUMENTS)
 :x: EC
 
 ## PackageCompletions
-TODO QueriedModulePackageProposal, ImportedModulePackageProposal, PackageDescriptorProposal
+:white_check_mark: IJ (TODO automatically add queried module)  
+:x: EC
 
 ## ParametersCompletionProposal
 :white_check_mark: IJ  
