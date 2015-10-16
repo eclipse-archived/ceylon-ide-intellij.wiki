@@ -34,7 +34,8 @@ TODO: preferences.getBoolean(\iCHAIN_LINKED_MODE_ARGUMENTS)
 :white_check_mark: EC
 
 ## ModuleCompletions
-TODO ModuleDescriptorProposal, ModuleProposal, JDKModuleProposal
+:white_check_mark: IJ  
+:x: EC
 
 ## PackageCompletions
 TODO QueriedModulePackageProposal, ImportedModulePackageProposal, PackageDescriptorProposal
