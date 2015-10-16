@@ -21,7 +21,7 @@ TODO: the selection is duplicated in `ControlStructureCompletionProposal` and `i
 
 ## InvocationCompletionProposal
 :white_check_mark: IJ  
-:x: EC
+:white_check_mark: EC
 
 TODO: preferences.getBoolean(\iCHAIN_LINKED_MODE_ARGUMENTS)
 
