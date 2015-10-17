@@ -23,8 +23,6 @@ TODO: the selection is duplicated in `ControlStructureCompletionProposal` and `i
 :white_check_mark: IJ  
 :white_check_mark: EC
 
-TODO: preferences.getBoolean(\iCHAIN_LINKED_MODE_ARGUMENTS)
-
 ## KeywordCompletionProposal
 :white_check_mark: IJ  
 :white_check_mark: EC
