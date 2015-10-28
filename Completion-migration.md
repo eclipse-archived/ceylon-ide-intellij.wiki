@@ -36,7 +36,7 @@ TODO: the selection is duplicated in `ControlStructureCompletionProposal` and `i
 :x: EC
 
 ## PackageCompletions
-:white_check_mark: IJ
+:white_check_mark: IJ  
 :x: EC (don't forget to replace `ModuleImportUtil` with an object that extends `AbstractModuleImportUtil`, and remove ModuleNode and ModuleVersionNode from ceylon-ide-eclipse)
 
 ## ParametersCompletionProposal
