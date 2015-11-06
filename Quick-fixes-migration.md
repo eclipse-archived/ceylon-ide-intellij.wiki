@@ -326,3 +326,7 @@ class A() {
 ```
 annotation object a {}
 ```
+
+## specify type
+
+TODO (we have a skeleton in SpecifyTypeQuickFix
