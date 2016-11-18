@@ -12,3 +12,4 @@
  - [ ] Create a GitHub release at `https://github.com/ceylon/ceylon-ide-intellij/releases`
  - [ ] Move the remaining open issues to the next milestone, and close the milestone
  - [ ] Upload the artifact to https://plugins.jetbrains.com/plugin/8625
+ - [ ] Bump the versions again to the next SNAPSHOT version
