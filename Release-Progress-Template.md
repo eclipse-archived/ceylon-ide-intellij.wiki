@@ -1,4 +1,4 @@
- - Checkout the tags in the dist, SDK, formatter, converter, ceylon-ide-common
+ - [ ] Checkout the tags in the dist, SDK, formatter, converter, ceylon-ide-common
  - [ ] Bump the versions in:
   * `plugin-ceylon-code/build.properties`
   * `CeylonIDEA.iml`
@@ -7,7 +7,7 @@
   * `.idea/libraries/Ceylon_IDE.xml`
   * `.idea/libraries/Ceylon_Runtime.xml`
  - [ ] Update the changelog in `META-INF/plugin.xml`
- - Run `ANT_OPTS="-Didea.is.internal=true" ant clean-all dist sdk intellij` from the dist
+ - [ ] Run `ANT_OPTS="-Didea.is.internal=true" ant clean-all dist sdk intellij` from the dist
  - [ ] Commit the changes and create a tag
  - [ ] Create a GitHub release at `https://github.com/ceylon/ceylon-ide-intellij/releases`
  - [ ] Move the remaining open issues to the next milestone, and close the milestone
