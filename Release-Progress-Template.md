@@ -3,7 +3,7 @@
  - [ ] Bump the versions in branch `version-1.x.y` in:
   * `build.properties`
   * `CeylonIDEA.iml`
-  * `source/org/intellij/plugins/ceylon/ide/ceylonCode/module.ceylon`
+  * `source/org/intellij/plugins/ceylon/ide/module.ceylon`
   * `.idea/libraries/Ceylon_IDE.xml`
   * `.idea/libraries/Ceylon_Runtime.xml`
  - [ ] Update the changelog in `META-INF/plugin.xml`
