@@ -1,10 +1,9 @@
 # Preparation of the release build 
  - [ ] create and checkout a branch `version-1.x.y`
  - [ ] Bump the versions in branch `version-1.x.y` in:
-  * `plugin-ceylon-code/build.properties`
+  * `build.properties`
   * `CeylonIDEA.iml`
-  * `plugin-ceylon-code/plugin-ceylon-code.iml`
-  * `plugin-ceylon-code/source/org/intellij/plugins/ceylon/ide/ceylonCode/module.ceylon`
+  * `source/org/intellij/plugins/ceylon/ide/ceylonCode/module.ceylon`
   * `.idea/libraries/Ceylon_IDE.xml`
   * `.idea/libraries/Ceylon_Runtime.xml`
  - [ ] Update the changelog in `META-INF/plugin.xml`
