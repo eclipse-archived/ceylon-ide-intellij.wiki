@@ -6,8 +6,8 @@
   * `source/org/intellij/plugins/ceylon/ide/module.ceylon`
   * `.idea/libraries/Ceylon_IDE.xml`
   * `.idea/libraries/Ceylon_Runtime.xml`
- - [ ] Update the changelog in `META-INF/plugin.xml`
- - [ ] Checkout the tags in the dist, SDK, formatter, converter, ceylon-ide-common
+ - [ ] Update the changelog in `resources/META-INF/plugin.xml`
+ - [ ] Checkout the tags (or the branch `version-1.x.y`) in the dist, SDK, formatter, converter, ceylon-ide-common
  - [ ] Run `ANT_OPTS="-Didea.is.internal=true" ant clean-all dist sdk intellij` from the dist
  - [ ] Commit the changes and create a tag
  - [ ] Upload the artifact to https://plugins.jetbrains.com/plugin/8625
